@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MD. MAHABUBUR RAHAMAN SIAM — DevOps Engineer</title>
+  <meta name="description" content="Portfolio of MD. MAHABUBUR RAHAMAN SIAM — DevOps Engineer: skills, projects, experience, certifications, and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b1020;         /* deep navy */
+      --bg-soft:#10162e;     /* card bg */
+      --fg: #e8ecf1;         /* text */
+      --muted:#a9b1c7;       /* subdued text */
+      --brand:#5ad1e8;       /* accent 1 */
+      --brand-2:#6cf0a7;     /* accent 2 */
+      --line:#1b2445;        /* hairline */
+      --chip:#121a36;        /* chip bg */
+      --warn:#ffb86b;
+      --ok:#8be9a8;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;
+      color:var(--fg);
+      background: radial-gradient(1200px 800px at 80% -10%, rgba(90,209,232,.12), transparent 60%),
+                  radial-gradient(800px 600px at -10% 10%, rgba(108,240,167,.10), transparent 55%),
+                  var(--bg);
+      line-height:1.6;
+    }
+    a{color:var(--brand);text-decoration:none}
+    a:hover{opacity:.85}
+    .container{max-width:1120px;margin-inline:auto;padding:24px}
+    /* Nav */
+    nav{
+      position:sticky;top:0;z-index:20;
+      backdrop-filter: blur(8px);
+      background: linear-gradient(180deg, rgba(11,16,32,.8), rgba(11,16,32,.35));
+      border-bottom:1px solid var(--line);
+    }
+    .navwrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
+    .brand .logo{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;box-shadow:var(--shadow)}
+    .brand .logo svg{filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+    .navlinks{display:flex;gap:20px;flex-wrap:wrap}
+    .navlinks a{padding:10px 12px;border-radius:12px;border:1px solid transparent}
+    .navlinks a:hover{border-color:var(--line);background:rgba(255,255,255,.02)}
+    .cta{padding:10px 14px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#041125;font-weight:700;box-shadow:var(--shadow);}
+
+    /* Sections */
+    section{padding:72px 0;border-bottom:1px solid var(--line)}
+    h1,h2,h3{line-height:1.2;margin:0}
+    h1{font-size:clamp(32px,5vw,54px)}
+    h2{font-size:clamp(24px,3.6vw,36px);margin-bottom:12px}
+    p.lead{font-size:clamp(16px,2.2vw,20px);color:var(--muted);margin-top:12px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}}
+    .hero-card{
+      padding:28px;border:1px solid var(--line);border-radius:var(--radius);
+      background:linear-gradient(180deg,var(--bg-soft),rgba(16,22,46,.4));
+      box-shadow:var(--shadow)
+    }
+    .pill{
+      display:inline-flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;
+      background:linear-gradient(135deg,rgba(90,209,232,.2),rgba(108,240,167,.15));
+      border:1px solid var(--line);font-weight:600;color:#dff7ff
+    }
+    .actions{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);font-weight:700}
+    .btn.primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#041125;border:none}
+    .btn.secondary:hover{background:rgba(255,255,255,.03)}
+
+    /* Chips */
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .chip{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--chip);font-weight:600}
+
+    /* Grid cards */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:660px){.grid{grid-template-columns:1fr}}
+    .card{padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--bg-soft),rgba(16,22,46,.35));box-shadow:var(--shadow)}
+    .card h3{margin-bottom:8px;font-size:20px}
+    .meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+
+    /* Timeline */
+    .timeline{position:relative;margin-top:8px}
+    .timeline::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+    .t-item{position:relative;margin-left:34px;margin-bottom:22px}
+    .t-item::before{content:"";position:absolute;left:-26px;top:4px;width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 0 0 3px #0b1020}
+
+    /* Footer */
+    footer{padding:42px 24px;text-align:center;color:var(--muted)}
+    .socials{display:flex;justify-content:center;gap:12px;margin-top:12px}
+    .socials a{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;border:1px solid var(--line)}
+
+    /* Utility */
+    .sr{position:absolute;left:-9999px}
+    .tag{font-size:12px;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted)}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;background:#0f1430;border:1px solid var(--line);padding:2px 6px;border-radius:6px}
+
+    /* Dark mode toggle */
+    .toggle{position:fixed;right:18px;bottom:18px;z-index:30}
+    .toggle button{border:1px solid var(--line);background:var(--chip);padding:10px 12px;border-radius:12px;box-shadow:var(--shadow);font-weight:700}
+
+    /* Simple progress bar for skills */
+    .bar{height:10px;background:#0f1530;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+    .bar > span{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2))}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container navwrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- Cloud & Gears Mark -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 16h10a4 4 0 0 0 0-8 5 5 0 0 0-9.58 1.64A3.5 3.5 0 0 0 7 16Z" stroke="#041125" stroke-width="1.5" fill="#e9feff"/>
+          </svg>
+        </div>
+        <span>SIAM — DevOps Engineer</span>
+      </div>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certs">Certifications</a>
+        <a href="#contact" class="cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <span class="pill">🚀 Available for full‑time & freelance</span>
+        <h1>MD. MAHABUBUR RAHAMAN SIAM</h1>
+        <h2 style="margin-top:6px;color:#d8ffe9">DevOps Engineer • CI/CD • Cloud • SRE</h2>
+        <p class="lead">I design, build, and automate reliable software delivery pipelines — from code to production — using modern cloud and DevOps tooling. I love turning fragile processes into fast, observable, and secure platforms.</p>
+        <div class="actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Get In Touch</a>
+          <a href="#resume" class="btn secondary">Download Résumé</a>
+        </div>
+        <div class="chips" aria-label="key highlights">
+          <span class="chip">CI/CD with GitHub Actions & Jenkins</span>
+          <span class="chip">Docker & Kubernetes</span>
+          <span class="chip">IaC: Terraform & Ansible</span>
+          <span class="chip">AWS • Azure • GCP</span>
+          <span class="chip">Monitoring: Prometheus, Grafana</span>
+          <span class="chip">Security & Cost Optimization</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop" alt="Abstract cloud and server racks" style="width:100%;height:auto;border-radius:16px;border:1px solid var(--line)">
+        <p class="meta" style="margin-top:8px">Building resilient platforms with cloud‑native best practices.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p class="lead">I am a DevOps engineer focused on automation, infrastructure as code, and platform reliability. I work closely with developers to streamline releases, improve observability, and maintain strong security baselines across environments.</p>
+      <div class="grid" style="margin-top:14px">
+        <div class="card">
+          <h3>What I Do</h3>
+          <ul>
+            <li>Design and maintain CI/CD pipelines (build, test, scan, deploy).</li>
+            <li>Containerize applications and orchestrate with Kubernetes.</li>
+            <li>Provision cloud resources with Terraform and manage config with Ansible.</li>
+            <li>Implement monitoring, alerting, and SLOs with Prometheus & Grafana.</li>
+            <li>Integrate security checks (SAST/DAST, secret scanning, SBOM).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Location: Bangladesh (GMT+6)</li>
+            <li>Collaboration: Agile/Scrum, Git‑flow, trunk‑based.</li>
+            <li>Communication: English & Bangla.</li>
+            <li>Interests: Platform engineering, FinOps, developer experience (DevEx).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Tooling Snapshot</h3>
+          <div class="chips">
+            <span class="chip">Linux</span>
+            <span class="chip">Git & GitHub</span>
+            <span class="chip">GitHub Actions</span>
+            <span class="chip">Jenkins</span>
+            <span class="chip">Docker</span>
+            <span class="chip">Kubernetes</span>
+            <span class="chip">Helm</span>
+            <span class="chip">Terraform</span>
+            <span class="chip">Ansible</span>
+            <span class="chip">AWS</span>
+            <span class="chip">Azure</span>
+            <span class="chip">GCP</span>
+            <span class="chip">Nginx</span>
+            <span class="chip">Prometheus</span>
+            <span class="chip">Grafana</span>
+            <span class="chip">ELK/EFK</span>
+            <span class="chip">Argo CD</span>
+            <span class="chip">SonarQube</span>
+            <span class="chip">Trivy</span>
+            <span class="chip">Vault</span>
+            <span class="chip">Bash</span>
+            <span class="chip">Python</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid" style="margin-top:10px">
+        <div class="card">
+          <h3>CI/CD & Automation</h3>
+          <div class="meta">GitHub Actions • GitLab CI • Jenkins • Argo CD</div>
+          <div class="bar" aria-label="proficiency"><span style="width:92%"></span></div>
+        </div>
+        <div class="card">
+          <h3>Containers & Orchestration</h3>
+          <div class="meta">Docker • Kubernetes • Helm • Kustomize</div>
+          <div class="bar"><span style="width:90%"></span></div>
+        </div>
+        <div class="card">
+          <h3>Cloud & Platform</h3>
+          <div class="meta">AWS • Azure • GCP • Linux • Networking • Nginx</div>
+          <div class="bar"><span style="width:88%"></span></div>
+        </div>
+        <div class="card">
+          <h3>Infrastructure as Code</h3>
+          <div class="meta">Terraform • Ansible • Packer • CloudFormation</div>
+          <div class="bar"><span style="width:86%"></span></div>
+        </div>
+        <div class="card">
+          <h3>Observability & SRE</h3>
+          <div class="meta">Prometheus • Grafana • ELK/EFK • Loki • Jaeger</div>
+          <div class="bar"><span style="width:84%"></span></div>
+        </div>
+        <div class="card">
+          <h3>Security & QA</h3>
+          <div class="meta">Trivy • Snyk • SonarQube • OWASP ZAP • Vault</div>
+          <div class="bar"><span style="width:80%"></span></div>
+        </div>
+      </div>
+      <p class="meta" style="margin-top:10px">Note: Percentages indicate comfort level (self‑assessed).</p>
+    </section>
+
+    <!-- EXPERIENCE (Timeline) -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="t-item">
+          <h3>DevOps Engineer — <span class="tag">Freelance / Open to Work</span></h3>
+          <div class="meta">2024 — Present · Remote</div>
+          <ul>
+            <li>Built reusable CI/CD templates with GitHub Actions for Node.js, Python, and containerized apps (build, test, scan, push, deploy).</li>
+            <li>Deployed production‑grade Kubernetes clusters and implemented GitOps with Argo CD and Helm for safe, audited releases.</li>
+            <li>Improved reliability and cost using autoscaling, rightsizing, and better caching across environments.</li>
+          </ul>
+        </div>
+        <!--
+          Duplicate the block below for more roles, or convert freelance to company roles.
+        <div class="t-item">
+          <h3>Title — Company</h3>
+          <div class="meta">Dates · Location</div>
+          <ul>
+            <li>Impact #1 with measurable outcome.</li>
+            <li>Impact #2 with metrics.</li>
+          </ul>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid" style="margin-top:12px">
+        <article class="card">
+          <h3>Kubernetes GitOps Platform</h3>
+          <div class="meta">Argo CD • Helm • Terraform • AWS</div>
+          <p>Provisioned EKS via Terraform, set up cluster add‑ons (Ingress, Cert‑Manager, ExternalDNS), and automated app delivery with Argo CD and Helm charts. Implemented HPA, PodDisruptionBudgets, and progressive delivery.</p>
+          <div class="chips">
+            <span class="chip">EKS</span>
+            <span class="chip">Argo CD</span>
+            <span class="chip">Helm</span>
+            <span class="chip">Let’s Encrypt</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>End‑to‑End CI/CD Template</h3>
+          <div class="meta">GitHub Actions • Trivy • SonarQube • Docker</div>
+          <p>Reusable workflow covering unit tests, coverage, lint, SAST, container scan, SBOM, and push to registry. Deploy to staging with manual approval gates.</p>
+          <div class="chips">
+            <span class="chip">CI Templates</span>
+            <span class="chip">SBOM</span>
+            <span class="chip">Security Gates</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Observability Stack</h3>
+          <div class="meta">Prometheus • Grafana • Loki • Tempo</div>
+          <p>Unified metrics, logs, and traces for microservices; SLO dashboards and alert routing via Alertmanager. Reduced MTTR by improving visibility of golden signals.</p>
+          <div class="chips">
+            <span class="chip">SLOs</span>
+            <span class="chip">Alerting</span>
+            <span class="chip">MTTR ↓</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certs">
+      <h2>Certifications</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>CKA / CKAD (in progress)</h3>
+          <div class="meta">Linux Foundation / CNCF</div>
+          <p>Hands‑on Kubernetes administration & application development skills.</p>
+        </div>
+        <div class="card">
+          <h3>AWS Certified Cloud Practitioner</h3>
+          <div class="meta">Amazon Web Services</div>
+          <p>Foundational AWS knowledge; cloud concepts, billing, and security.</p>
+        </div>
+        <div class="card">
+          <h3>HashiCorp Terraform Associate</h3>
+          <div class="meta">HashiCorp</div>
+          <p>Validated IaC best practices, modules, state mgmt, and provisioning.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Let’s build something reliable.</h3>
+          <p class="meta">Email and links are placeholders — replace with your details.</p>
+          <ul>
+            <li>📧 Email: <a href="mailto:siam.devops@example.com">siam.devops@example.com</a></li>
+            <li>🔗 GitHub: <a href="https://github.com/your-github" target="_blank" rel="noopener">github.com/your-github</a></li>
+            <li>💼 LinkedIn: <a href="https://www.linkedin.com/in/your-linkedin/" target="_blank" rel="noopener">linkedin.com/in/your-linkedin</a></li>
+            <li>📱 Phone/WhatsApp: <span class="kbd">+8801XXXXXXXXX</span></li>
+          </ul>
+          <div class="socials">
+            <a href="#" aria-label="GitHub">🐙 GitHub</a>
+            <a href="#" aria-label="LinkedIn">🔗 LinkedIn</a>
+            <a href="#" aria-label="Email">✉️ Email</a>
+          </div>
+        </div>
+        <div class="card" id="resume">
+          <h3>Résumé</h3>
+          <p>Download a PDF version of my résumé.</p>
+          <a class="btn primary" href="./MD_MAHABUBUR_RAHAMAN_SIAM_Resume.pdf" download>Download PDF</a>
+          <p class="meta" style="margin-top:8px">Place your <code>MD_MAHABUBUR_RAHAMAN_SIAM_Resume.pdf</code> file next to this HTML.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="y"></span> MD. MAHABUBUR RAHAMAN SIAM · DevOps Engineer</div>
+    <div class="socials" style="margin-top:16px">
+      <a href="#home">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toggle">
+    <button id="themeBtn" aria-label="Toggle contrast">Toggle Contrast</button>
+  </div>
+
+  <script>
+    // current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+    // very simple contrast toggle (switch brand accents for accessibility)
+    const btn = document.getElementById('themeBtn');
+    const orig = getComputedStyle(document.documentElement).getPropertyValue('--brand').trim();
+    let toggled = false;
+    btn.addEventListener('click', () => {
+      toggled = !toggled;
+      document.documentElement.style.setProperty('--brand', toggled ? '#ffd166' : orig);
+      document.documentElement.style.setProperty('--brand-2', toggled ? '#fca311' : '#6cf0a7');
+    });
+  </script>
+
+  <!--
+    ✦ How to customize quickly
+    1) Replace placeholder links in the CONTACT section.
+    2) Add your real projects (title, stack, impact). Duplicate a .card in the Projects grid.
+    3) Update CERTIFICATIONS as needed.
+    4) Put your PDF résumé next to this HTML and keep the same filename used above.
+    5) Deploy free on GitHub Pages/Netlify/Vercel.
+  -->
+</body>
+</html>
