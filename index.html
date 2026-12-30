@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Mahabubur Rahaman Siam</title>
+<meta name="description" content="Computer science student at AIUB working on machine learning for security and healthcare data.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,750&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#E9EEF3;--sheet:#FAFCFD;--ink:#17253D;--soft:#51617A;--line:#C3CEDA;--safe:#1F6F8B;--bait:#C8541B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 "Bricolage Grotesque","Segoe UI",Roboto,sans-serif}
+a{color:var(--safe);text-underline-offset:.2em}
+a:focus-visible,input:focus-visible{outline:3px solid var(--bait);outline-offset:4px;border-radius:2px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;justify-content:space-between;padding:1.5rem 0}
+header.top b{font-weight:600}
+header.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+h1{font-size:clamp(2.1rem,6.2vw,4rem);line-height:1.04;font-weight:750;letter-spacing:-.025em;margin:2.5rem 0 1.25rem;max-width:17ch;text-wrap:balance}
+.lead{max-width:60ch;font-size:1.1875rem;margin:0 0 2.5rem;color:var(--soft)}
+.demo{background:var(--sheet);border:1px solid var(--line);padding:1.25rem}
+.demo svg{display:block;width:100%;height:auto}
+.axis{display:flex;justify-content:space-between;color:var(--soft);font-size:.95rem}
+.demo label{display:block;font-weight:600;margin:.5rem 0 .25rem}
+input[type=range]{width:100%;accent-color:var(--ink);height:2rem;margin:0}
+.read{display:flex;flex-wrap:wrap;gap:.25rem 2rem;align-items:baseline;margin-top:.5rem}
+.read output{font-size:1.75rem;font-weight:750;font-variant-numeric:tabular-nums}
+.note{color:var(--soft);font-size:.95rem;max-width:68ch;margin:.75rem 0 0}
+section{padding:3.5rem 0 0}
+h2{font-size:1.75rem;line-height:1.15;font-weight:750;letter-spacing:-.015em;margin:0 0 1.25rem}
+h3{font-size:1.1875rem;line-height:1.35;font-weight:600;margin:0 0 .25rem;text-wrap:balance}
+p{margin:0 0 .75rem;max-width:68ch}
+.rows>*{border-top:1px solid var(--line);padding:1.25rem 0;display:grid;gap:.25rem 2rem}
+.when{color:var(--soft)}
+@media(min-width:48rem){.rows>*{grid-template-columns:13rem 1fr}}
+.prize{font-weight:600;color:var(--bait)}
+footer{padding:4rem 0 3rem}
+footer p{font-size:1.1875rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><b>Md. Mahabubur Rahaman Siam</b><nav aria-label="Sections"><a href="#papers">Papers</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<main>
+<h1>When a model looks too good, I check the data.</h1>
+<p class="lead">I am a final-year Computer Science and Engineering student at American International University-Bangladesh. I work on machine learning for security and healthcare, and I build web and desktop software.</p>
+
+<div class="demo">
+<svg viewBox="0 0 900 212" role="img" aria-label="Example points for safe and phishing links, divided by a movable line"><g id="dots"></g><line id="cut" y1="8" y2="204" stroke="#17253D" stroke-width="3"/></svg>
+<div class="axis"><span>Shorter links</span><span>Longer links</span></div>
+<label for="t">Move the line: everything to its right is called phishing</label>
+<input id="t" type="range" min="0" max="900" value="250">
+<div class="read"><output id="acc" for="t"></output><span>of these links sorted correctly by one rule. <span style="color:var(--safe)">Blue is safe</span>, <span style="color:var(--bait)">orange is phishing</span>.</span></div>
+<p class="note">If link length alone gets most answers right, a model can score well without learning what phishing is. My Shortcut Index paper measures this problem in real datasets. The points here are made up for illustration.</p>
+</div>
+
+<section id="papers"><h2>Papers</h2><div class="rows">
+<article><div class="when">ICCIT 2026<br>First author</div><div><h3>Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index</h3><p>A score that shows how much of a phishing dataset simple rules can solve, and names the rule responsible.</p><a href="https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index">Code and results</a></div></article>
+<article><div class="when">IEEE CSDE 2026<br>Second author</div><div><h3>Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and How Much Is Discharge Timing?</h3><p class="prize">Outstanding Paper Award</p><p>Survival analysis that separates a patient's recovery from the timing of discharge.</p><a href="https://github.com/siam1234-Brand/TBIMS-MACHINE">Code and results</a></div></article>
+</div></section>
+
+<section id="projects"><h2>Projects</h2><p>Course projects at AIUB, most of them done in groups.</p><div class="rows">
+<article><div class="when">Python, scikit-learn</div><div><h3><a href="https://github.com/siam1234-Brand/python-Final-Project-">Student Dropout Prediction</a></h3><p>Classifies 4,424 students as dropout, enrolled or graduate. I handled model training, cross-validation and evaluation.</p></div></article>
+<article><div class="when">C#, SQL Server</div><div><h3><a href="https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project">Delivery Management System</a></h3><p>Desktop application for shipments, payments and tracking, with a workspace for each role.</p></div></article>
+<article><div class="when">PHP, MySQL</div><div><h3><a href="https://github.com/siam1234-Brand/hospital_appointment_project">Hospital Appointment and Management System</a></h3><p>Admin module for doctors, staff, patients, appointments and billing.</p></div></article>
+<article><div class="when">C++, OpenGL</div><div><h3><a href="https://github.com/siam1234-Brand/GRAPHICS-PROJECT.">Journey of a Student Life</a></h3><p>Three animated scenes from school to university, drawn entirely in code.</p></div></article>
+<article><div class="when">Cisco Packet Tracer</div><div><h3><a href="https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot">Computer Network Configuration</a></h3><p>Simulations of DHCP, DNS, web, email, VLAN routing and IoT devices.</p></div></article>
+</div></section>
+
+<section id="experience"><h2>Experience and education</h2><div class="rows">
+<article><div class="when">Oct 2026 to Dec 2026</div><div><h3>IT Intern, ICT Division, NCC Bank PLC</h3><p>Workstation setup, Windows upgrades, printer support and domain troubleshooting at the head office in Dhaka.</p></div></article>
+<article><div class="when">Expected Feb 2027</div><div><h3>BSc in Computer Science and Engineering</h3><p>American International University-Bangladesh (AIUB). Dean's List four times.</p></div></article>
+<article><div class="when">Aug 2023</div><div><h3>Cisco IT Essentials</h3><p>Cisco Networking Academy.</p></div></article>
+</div></section>
+</main>
+<footer id="contact"><h2>Contact</h2><p>I am looking for a research-based Master's position starting in Fall 2027. The best way to reach me is <a href="https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380">LinkedIn</a>. My code is on <a href="https://github.com/siam1234-Brand">GitHub</a>.</p></footer>
+</div>
+<script>
+// Fixed pseudo-random points, so the picture is the same on every visit
+let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647,g=()=>(rnd()+rnd()+rnd()+rnd()-2)/2;
+const clip=x=>Math.min(888,Math.max(12,x));const pts=[];for(let i=0;i<70;i++){pts.push({x:clip(275+g()*330),y:18+rnd()*176,b:0});pts.push({x:clip(640+g()*330),y:18+rnd()*176,b:1})}
+const NS='http://www.w3.org/2000/svg',box=document.getElementById('dots'),t=document.getElementById('t');
+for(const p of pts){const c=document.createElementNS(NS,p.b?'rect':'circle');if(p.b){c.setAttribute('x',p.x-6);c.setAttribute('y',p.y-6);c.setAttribute('width',12);c.setAttribute('height',12)}else{c.setAttribute('cx',p.x);c.setAttribute('cy',p.y);c.setAttribute('r',6.5)}c.setAttribute('fill',p.b?'#C8541B':'#1F6F8B');p.el=c;box.append(c)}
+function draw(){const v=+t.value,l=document.getElementById('cut');l.setAttribute('x1',v);l.setAttribute('x2',v);let ok=0;for(const p of pts){const r=(p.x>v)==!!p.b;ok+=r;p.el.setAttribute('opacity',r?1:.32)}document.getElementById('acc').value=Math.round(100*ok/pts.length)+'%'}
+t.addEventListener('input',draw);draw();
+</script>
+</body>
+</html>
