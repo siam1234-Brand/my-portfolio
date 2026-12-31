@@ -4,37 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Md. Mahabubur Rahaman Siam</title>
-<meta name="description" content="Computer science student at AIUB, Dhaka, working on machine learning for security and healthcare.">
-<meta name="theme-color" content="#2436B8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232436B8'/%3E%3Ccircle cx='10' cy='16' r='4.5' fill='white'/%3E%3Crect x='19' y='11.5' width='9' height='9' fill='%23FF9AA6'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="Final-year Computer Science and Engineering student at AIUB, Dhaka. Research on dataset quality and machine learning for security and healthcare.">
+<meta name="author" content="Md. Mahabubur Rahaman Siam">
+<meta name="theme-color" content="#1C2B7C">
+<link rel="canonical" href="https://siam1234-brand.github.io/my-portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Md. Mahabubur Rahaman Siam">
+<meta property="og:description" content="Research on dataset quality and machine learning for security and healthcare.">
+<meta property="og:url" content="https://siam1234-brand.github.io/my-portfolio/">
+<meta property="og:image" content="https://siam1234-brand.github.io/my-portfolio/images/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231C2B7C'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=3">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Md. Mahabubur Rahaman Siam","url":"https://siam1234-brand.github.io/my-portfolio/","affiliation":{"@type":"CollegeOrUniversity","name":"American International University-Bangladesh"},"sameAs":["https://github.com/siam1234-Brand","https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- The text of this page comes from content.txt. You do not need to edit this file. -->
-<header class="hero">
-  <nav aria-label="Sections"><a class="me" href="#top">Siam</a><span id="nav"></span></nav>
-  <div class="intro" id="top">
-    <h1 id="name">Md. Mahabubur Rahaman Siam</h1>
-    <p id="intro">I study how datasets can mislead machine learning models, with a focus on security and healthcare.</p>
-    <p id="now"></p>
-    <p class="links" id="links"></p>
-  </div>
-  <figure class="demo">
-    <svg id="plot" viewBox="0 0 620 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Points for safe links and phishing links, divided by a line that you can move"></svg>
-    <div class="control">
-      <label for="cut">Move the line. Everything to its right is called phishing.</label>
-      <input id="cut" type="range" min="20" max="600" value="235">
-      <p><output id="score" for="cut"></output> <span>sorted correctly by one rule</span></p>
-      <figcaption>Circles are safe links and squares are phishing. The points are made up. My Shortcut Index paper looks for this problem in real datasets.</figcaption>
+<header class="top" id="top">
+  <nav class="wrap" aria-label="Sections"><a class="me" href="#top">Md. M. R. Siam</a><span id="nav"></span></nav>
+  <div class="wrap intro">
+    <img class="face" id="photo" src="images/siam.jpg" alt="Photo of Md. Mahabubur Rahaman Siam" width="450" height="585">
+    <div>
+      <h1 id="name">Md. Mahabubur Rahaman Siam</h1>
+      <p class="role"><span id="role">Final-year BSc student in Computer Science and Engineering</span><br><span id="place">American International University-Bangladesh (AIUB), Dhaka</span></p>
+      <p id="intro">I study how datasets can mislead machine learning models.</p>
+      <p id="now"></p>
+      <p class="links" id="links"></p>
     </div>
-  </figure>
+  </div>
 </header>
 
 <main id="main"><noscript><p class="wrap">Please turn on JavaScript to see this page, or visit <a href="https://github.com/siam1234-Brand">my GitHub profile</a>.</p></noscript></main>
 
+<!-- Shown under the publication that has "demo: yes" -->
+<figure class="demo" id="demo" hidden>
+  <div><h4>Try the idea</h4>
+    <p>Move the line. Every link to its right is called phishing. One rule on one number already sorts most links, so a model can score well here without learning what phishing is.</p>
+    <label for="cut">Position of the line</label>
+    <input id="cut" type="range" min="20" max="600" value="235">
+    <p><output id="score" for="cut"></output> <span>sorted correctly by one rule</span></p>
+    <figcaption>Circles are safe links and squares are phishing. These points are made up for illustration.</figcaption></div>
+  <svg id="plot" viewBox="0 0 620 330" role="img" aria-label="Points for safe links and phishing links, divided by a line that you can move"></svg>
+</figure>
+
 <footer id="contact"><div class="wrap"><h2>Contact</h2><p id="ask"></p><p class="links" id="links2"></p></div></footer>
-<script src="site.js"></script>
+<script src="site.js?v=3"></script>
 </body>
 </html>

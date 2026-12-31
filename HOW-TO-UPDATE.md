@@ -51,8 +51,23 @@ date: Jan 2027
 
 ## ইমেইল আর CV যোগ করা
 
-- ইমেইল: `email:`-এর পরে ঠিকানা লিখুন।
-- CV: PDF আপলোড করে `cv:`-এর পরে ফাইলের নাম লিখুন। সাইটটা সবাই দেখতে পাবে, তাই CV-তে ফোন নম্বর রাখবেন কি না ভেবে নিন।
+- ইমেইল: `email:`-এর পরের ঠিকানাটা বদলান।
+- CV: নতুন PDF-এর নাম `Siam-CV.pdf` রেখে [এখানে আপলোড](https://github.com/siam1234-Brand/my-portfolio/upload/main) করুন, পুরোনোটা বদলে যাবে। সাইটের CV-তে ফোন নম্বর নেই, কারণ সাইটটা সবাই দেখতে পায়।
+
+## নতুন পেপার যোগ করা
+
+`# Publications`-এর নিচে বসান:
+
+```
+title: Paper title
+authors: Md. Mahabubur Rahaman Siam, Co-author Name
+place: Conference or journal name
+summary: One or two sentences.
+paper: https://doi.org/...
+code: https://github.com/...
+```
+
+`paper:` লাইনে DOI দিলে "Read the paper" লিংক দেখাবে। না থাকলে লাইনটা বাদ দিন।
 
 ## নতুন ভাগ যোগ করা
 

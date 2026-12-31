@@ -12,15 +12,51 @@
 
 # About
 name: Md. Mahabubur Rahaman Siam
-intro: I study how datasets can mislead machine learning models, with a focus on security and healthcare. I am a final-year Computer Science and Engineering student at American International University-Bangladesh in Dhaka.
+role: Final-year BSc student in Computer Science and Engineering
+place: American International University-Bangladesh (AIUB), Dhaka
+intro: I study how datasets can mislead machine learning models, and how to check that a good score is real. My work so far covers phishing detection, patient recovery and medical images.
 // Your picture. To change it, upload a new one to the images folder and write its name here.
 photo: images/siam.jpg
 now: I am looking for a research-based Master's position starting in Fall 2027.
 linkedin: https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380
 github: https://github.com/siam1234-Brand
 email: md.mahabuburrahmansiam@gmail.com
-// Upload a PDF to this repository and write its file name here, for example cv.pdf
-cv:
+// To change the CV, upload a new PDF with the same name.
+cv: Siam-CV.pdf
+
+
+# Research interests
+title: Dataset quality
+summary: Finding shortcuts that let a model score well without learning the task.
+
+title: Machine learning for security
+summary: Phishing detection, and testing models on data from other sources.
+
+title: Machine learning for healthcare
+summary: Survival analysis of patient recovery, and breast cancer images.
+
+
+# Publications
+title: Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index
+authors: Md. Mahabubur Rahaman Siam, Soumik Das Dipon, Sayma Rahman Shanta
+place: 29th International Conference on Computer and Information Technology (ICCIT 2026)
+summary: Some phishing datasets can be solved with one simple rule, so a high score says little about the model. This paper gives a score from 0 to 1 that finds such datasets and names the rule responsible.
+code: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
+// When the paper has a DOI, add a line here:  paper: https://doi.org/...
+demo: yes
+
+title: Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and How Much Is Discharge Timing?
+authors: Mohammad Ali Masud, Md. Mahabubur Rahaman Siam, Sanjida Afrin Bristi, Abdullah Al Shaihid Mahem, Sharfuddin Mahmood
+place: 11th IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE 2026)
+award: Outstanding Paper Award
+summary: Recovery is only seen while a patient is still in hospital. Using 17,895 rehabilitation stays, this survival analysis separates how much of a prediction is about recovery and how much is about the day of discharge.
+code: https://github.com/siam1234-Brand/TBIMS-MACHINE
+
+
+# Work in progress
+title: Breast cancer subtypes in histopathology images
+place: Undergraduate thesis
+summary: Classifying breast cancer subtypes from microscope images, with separate datasets kept for external validation.
 
 
 # News
@@ -32,30 +68,6 @@ date: Nov 2026
 
 title: Started an internship in the ICT Division of NCC Bank PLC
 date: Oct 2026
-
-
-# Research
-title: Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index
-link: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
-place: ICCIT 2026
-role: first author
-summary: Some phishing datasets can be solved with one simple rule, so a high score says little about the model. This paper gives a score that finds such datasets and names the rule responsible.
-figure: 3
-figure note: simple checks combined into one score from 0 to 1
-
-title: Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and How Much Is Discharge Timing?
-link: https://github.com/siam1234-Brand/TBIMS-MACHINE
-place: IEEE CSDE 2026
-role: second author
-award: Outstanding Paper Award
-summary: Recovery is only seen while a patient is still in hospital. This survival analysis separates how much of a prediction is about recovery and how much is about the day of discharge.
-figure: 17,895
-figure note: rehabilitation stays analysed
-
-title: Breast cancer subtypes in histopathology images
-place: Undergraduate thesis
-role: in progress
-summary: Classifying breast cancer subtypes from microscope images, with separate datasets kept for external validation.
 
 
 # Projects

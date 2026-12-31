@@ -15,7 +15,7 @@ My research, projects and experience on one page
 | File | What it holds |
 |---|---|
 | [`content.txt`](./content.txt) | All the text of the site. This is the only file to edit for updates. |
-| [`images/`](./images) | Project pictures |
+| [`images/`](./images) | Photo and project pictures |
 | `index.html`, `style.css`, `site.js` | Page structure, look, and the script that builds the page from `content.txt` |
 | `fonts/` | Spectral and Instrument Sans, both under the SIL Open Font License |
 
