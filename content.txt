@@ -1,0 +1,143 @@
+// ==============================================================
+//  ALL THE TEXT OF THE WEBSITE IS IN THIS FILE.
+//
+//  To change the site: edit a line, then press "Commit changes".
+//  The site shows the change after a minute or two.
+//
+//  #  starts a section. The order here is the order on the site.
+//  title:  starts a new entry inside a section.
+//  Delete a whole line if you do not need it.
+//  Lines that start with // are notes and never show on the site.
+// ==============================================================
+
+# About
+name: Md. Mahabubur Rahaman Siam
+intro: I study how datasets can mislead machine learning models, with a focus on security and healthcare. I am a final-year Computer Science and Engineering student at American International University-Bangladesh in Dhaka.
+now: I am looking for a research-based Master's position starting in Fall 2027.
+linkedin: https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380
+github: https://github.com/siam1234-Brand
+// Write your address after "email:" to show it on the site.
+email:
+// Upload a PDF to this repository and write its file name here, for example cv.pdf
+cv:
+
+
+# News
+title: Presented the Shortcut Index paper at ICCIT 2026
+date: Dec 2026
+
+title: Our paper on post-traumatic amnesia won the Outstanding Paper Award at IEEE CSDE 2026
+date: Nov 2026
+
+title: Started an internship in the ICT Division of NCC Bank PLC
+date: Oct 2026
+
+
+# Research
+title: Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index
+link: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
+place: ICCIT 2026
+role: first author
+summary: Some phishing datasets can be solved with one simple rule, so a high score says little about the model. This paper gives a score that finds such datasets and names the rule responsible.
+figure: 3
+figure note: simple checks combined into one score from 0 to 1
+
+title: Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and How Much Is Discharge Timing?
+link: https://github.com/siam1234-Brand/TBIMS-MACHINE
+place: IEEE CSDE 2026
+role: second author
+award: Outstanding Paper Award
+summary: Recovery is only seen while a patient is still in hospital. This survival analysis separates how much of a prediction is about recovery and how much is about the day of discharge.
+figure: 17,895
+figure note: rehabilitation stays analysed
+
+title: Breast cancer subtypes in histopathology images
+place: Undergraduate thesis
+role: in progress
+summary: Classifying breast cancer subtypes from microscope images, with separate datasets kept for external validation.
+
+
+# Projects
+title: Student Dropout Prediction
+link: https://github.com/siam1234-Brand/python-Final-Project-
+built with: Python, scikit-learn
+image: images/dropout.png
+summary: Predicts whether a student drops out, stays enrolled or graduates, using data on 4,424 students. The random forest reaches a macro-F1 of 0.70 on unseen students, against 0.22 for the baseline. I handled model training, cross-validation and evaluation in a team of four.
+
+title: Journey of a Student Life
+link: https://github.com/siam1234-Brand/GRAPHICS-PROJECT.
+built with: C++, OpenGL
+image: images/journey.jpg
+summary: Three animated scenes from school to university, drawn entirely in code. Group project.
+
+title: Delivery Management System
+link: https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project
+built with: C#, SQL Server
+image: images/delivery.jpg
+summary: Desktop application for shipments, payments and tracking, with a workspace for each role. Group project.
+
+title: Computer Network Configuration
+link: https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot
+built with: Cisco Packet Tracer
+image: images/network.jpg
+summary: Working simulations of DHCP, DNS, web and email servers, VLAN routing and IoT devices. Team of two.
+
+title: Hospital Appointment and Management System
+link: https://github.com/siam1234-Brand/hospital_appointment_project
+built with: PHP, MySQL
+summary: Admin module for doctors, staff, patients, appointments and billing. Group project.
+
+
+# Experience
+title: IT Intern, ICT Division
+place: NCC Bank PLC, Head Office, Dhaka
+date: Oct 2026 to Dec 2026
+summary: Workstation setup, Windows upgrades, printer support and domain troubleshooting for bank staff.
+
+
+# Education
+title: BSc in Computer Science and Engineering
+place: American International University-Bangladesh (AIUB), Dhaka
+date: Expected Feb 2027
+summary: Dean's List four times.
+
+title: Higher Secondary Certificate
+place: Bhasha Soinik Ajitguha College, Cumilla
+date: 2022
+
+title: Secondary School Certificate
+place: Cumilla Modern High School, Cumilla
+date: 2020
+
+
+# Awards and certificates
+title: Outstanding Paper Award
+place: IEEE CSDE 2026
+date: Nov 2026
+
+title: Cisco IT Essentials
+place: Cisco Networking Academy
+date: Aug 2023
+
+
+# Volunteering
+title: Volunteer, Local Food Bank
+place: Cumilla
+date: Since Mar 2018
+
+title: Member, Bangladesh YoungStar Social Organization
+date: Since May 2019
+
+
+# Skills
+title: Programming
+list: Python, C#, Java, C++, PHP, JavaScript, SQL, R
+
+title: Web and desktop
+list: ASP.NET Core, PHP (MVC), HTML, CSS, WPF, Windows Forms
+
+title: Databases
+list: Microsoft SQL Server, MySQL, Oracle 10g
+
+title: Systems and networks
+list: Windows deployment, Active Directory, Linux basics, Cisco Packet Tracer

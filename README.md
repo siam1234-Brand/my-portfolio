@@ -1,21 +1,24 @@
 <div align="center">
 
-# Portfolio
+# Personal website
 
-My papers, projects and experience on one page
+My research, projects and experience on one page
 
 <img alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white">
 
-</div>
-
-A single static page without a build step. Open `index.html` in a browser, or serve the folder with any static host.
-
-The example at the top shows the idea behind my [Shortcut Index paper](https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index): sometimes one simple rule is enough to get a high score. Its points are made up for illustration.
-
----
-
-<div align="center">
-
-<a href="https://github.com/siam1234-Brand">Md. Mahabubur Rahaman Siam</a> | <a href="https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380">LinkedIn</a>
+**[siam1234-brand.github.io/my-portfolio](https://siam1234-brand.github.io/my-portfolio/)**
 
 </div>
+
+## How it is organized
+
+| File | What it holds |
+|---|---|
+| [`content.txt`](./content.txt) | All the text of the site. This is the only file to edit for updates. |
+| [`images/`](./images) | Project pictures |
+| `index.html`, `style.css`, `site.js` | Page structure, look, and the script that builds the page from `content.txt` |
+| `fonts/` | Spectral and Instrument Sans, both under the SIL Open Font License |
+
+There is no build step. GitHub Pages serves the files as they are.
+
+The guide for updating the site is in [`HOW-TO-UPDATE.md`](./HOW-TO-UPDATE.md) (in Bangla).
