@@ -194,9 +194,10 @@ image: images/csde-certificate.jpg
 summary: The picture shows the certificate of presentation.
 
 title: Dean's List Honors, four times
+link: https://aiub.edu/deans-listdeans-honorable-mention-from-fst-fall-2023-2024-to-fall-2024-2025
 place: Faculty of Science and Technology, AIUB
 image: images/deans-list.jpg
-summary: The picture shows the certificate for Fall 2024-25.
+summary: The picture shows the certificate for Fall 2024-25. The linked AIUB list covers two of the four: Spring 2023-24 and Fall 2024-25.
 
 title: Poster Presentation, FastRoboX 1.0
 place: National Robotics Competition, IEEE BUBT Student Branch and BUBT
