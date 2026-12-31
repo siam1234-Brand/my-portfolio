@@ -80,8 +80,9 @@ summary: One or two sentences.
 
 - `Siam-CV.pdf` হলো Academic CV
 - `Siam-Resume.pdf` হলো Software/ML Resume
+- `Siam-Bank-IT-Resume.pdf` হলো Bank IT Resume
 
-সাইটটা সবাই দেখতে পায়, তাই এই দুটো ফাইলে ফোন নম্বর রাখা হয়নি।
+সাইটটা সবাই দেখতে পায়, তাই এই তিনটা ফাইলে ফোন নম্বর রাখা হয়নি।
 
 ## ছবি যোগ করা
 

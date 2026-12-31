@@ -16,7 +16,7 @@ My research, projects and experience on one page
 |---|---|
 | [`content.txt`](./content.txt) | All the text of the site. This is the only file to edit for updates. |
 | [`images/`](./images) | Photo and project pictures |
-| `Siam-CV.pdf`, `Siam-Resume.pdf` | Academic CV and software/ML resume, without a phone number |
+| `Siam-CV.pdf`, `Siam-Resume.pdf`, `Siam-Bank-IT-Resume.pdf` | Academic CV, software/ML resume and bank IT resume, without a phone number |
 | `index.html`, `style.css`, `site.js` | Page structure, look, and the script that builds the page from `content.txt` |
 | `fonts/` | Inter and JetBrains Mono, both under the SIL Open Font License |
 

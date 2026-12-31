@@ -32,6 +32,7 @@ facebook: https://www.facebook.com/siam1234Brand
 // To change a CV, upload a new PDF with the same name.
 academic cv: Siam-CV.pdf
 resume: Siam-Resume.pdf
+bank resume: Siam-Bank-IT-Resume.pdf
 
 
 # Research
@@ -124,7 +125,7 @@ summary: Three animated scenes from school to university, drawn entirely in code
 title: Personal Expense Tracker
 code: https://github.com/siam1234-Brand/expense-tracker
 tags: Python, Tkinter, NumPy
-summary: Offline desktop application for income, expenses and monthly budgets, with charts and reports.
+summary: Offline desktop application for income, expenses and monthly budgets, with charts and reports. Team of four.
 
 title: Freight Forwarder Management System
 code: https://github.com/siam1234-Brand/DATA-BASE_PROJECT

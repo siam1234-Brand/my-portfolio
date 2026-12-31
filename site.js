@@ -1,7 +1,7 @@
 // Reads content.txt and builds the page. You do not need to edit this file.
 {
 const FACTS={problem:'Problem',architecture:'Architecture',impact:'Impact',datasets:'Datasets',encoders:'Encoders',aggregation:'Aggregation'};
-const KEYS=['name','tagline','summary','badges','badge link','photo','available','email','github','linkedin','scholar','orcid','whatsapp','teams','facebook','academic cv','resume',
+const KEYS=['name','tagline','summary','badges','badge link','photo','available','email','github','linkedin','scholar','orcid','whatsapp','teams','facebook','academic cv','resume','bank resume',
   'intro','title','link','status','venue','award','authors','conference','location','year','month','tags','code','doi','press','certificate','cite as','demo',
   'context','note','image','place','date','languages','tools','methods','list',...Object.keys(FACTS)];
 
@@ -115,7 +115,7 @@ function build(parts){
   const show=(id,list)=>{for(const[k,label]of list)if(me[k]){const a=link((url[k]||(v=>v))(me[k]),'');a.append(icon(k),k==='whatsapp'&&!/^https?:/.test(me[k])?label+' '+me[k]:label);$(id).append(a)}};
   const web=[['github','GitHub'],['linkedin','LinkedIn'],['scholar','Google Scholar'],['orcid','ORCID']];
   show('profiles',[['email','Email'],...web]);show('profiles2',[...web,['whatsapp','WhatsApp'],['teams','Microsoft Teams'],['facebook','Facebook']]);
-  const cvs=[['academic cv','Academic CV','For Master’s and research applications'],['resume','Software/ML Resume','For software, ML and bank IT jobs']].filter(c=>me[c[0]]);
+  const cvs=[['academic cv','Academic CV','For Master’s and research applications'],['resume','Software/ML Resume','For software and ML jobs'],['bank resume','Bank IT Resume','For bank and IT support jobs']].filter(c=>me[c[0]]);
   for(const id of['cvmenu','herocv']){const m=$(id);if(!cvs.length){m.remove();continue}
     for(const[k,t,s]of cvs){const a=link(me[k],t);a.append(el('span','',s));m.lastElementChild.append(a)}}
   $('fine').textContent='© '+new Date().getFullYear()+' '+(me.name||'');
