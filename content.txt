@@ -158,11 +158,11 @@ place: American International University-Bangladesh (AIUB), Dhaka
 date: Expected Mar 2027
 summary: Major in Information Systems. CGPA 3.88/4.00. Coursework includes Machine Learning, Artificial Intelligence, Data Science, Algorithms and Research Methodology.
 
-title: Higher Secondary Certificate
+title: Higher Secondary Certificate (HSC), Science
 place: Bhasha Soinik Ajitguha College, Cumilla
 date: 2022
 
-title: Secondary School Certificate
+title: Secondary School Certificate (SSC), Science
 place: Cumilla Modern High School, Cumilla
 date: 2020
 
