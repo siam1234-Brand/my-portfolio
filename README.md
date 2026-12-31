@@ -4,7 +4,7 @@
 
 My research, projects and experience on one page
 
-<img alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white"> <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square">
+<img alt="HTML" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white"> <img alt="All rights reserved" src="https://img.shields.io/badge/License-All_rights_reserved-A91D22?style=flat-square">
 
 **[siam1234-brand.github.io/my-portfolio](https://siam1234-brand.github.io/my-portfolio/)**
 
@@ -26,8 +26,6 @@ The guide for updating the site is in [`HOW-TO-UPDATE.md`](./HOW-TO-UPDATE.md) (
 
 ## License
 
-The code (`index.html`, `style.css`, `site.js`) is under the [MIT License](./LICENSE), so you can reuse it for your own site.
+**All rights reserved.** You are welcome to view the site and to download my CVs to consider me for study, research or work. Please do not copy, reuse or republish the code, design, text, photo, CVs or certificates without my written permission. The full terms are in [`LICENSE`](./LICENSE).
 
-The MIT License does not cover my personal content: the text in `content.txt`, the CVs, and everything in `images/`, including my photo and certificates. All rights to these are reserved, so please replace them with your own.
-
-The fonts have their own license, the SIL Open Font License: [Inter](./fonts/Inter-OFL.txt) and [JetBrains Mono](./fonts/JetBrainsMono-OFL.txt).
+The fonts are not mine. They have their own license, the SIL Open Font License: [Inter](./fonts/Inter-OFL.txt) and [JetBrains Mono](./fonts/JetBrainsMono-OFL.txt).
