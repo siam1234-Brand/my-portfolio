@@ -138,15 +138,17 @@ place: Faculty of Science and Technology, AIUB
 summary: The certificate shown is for a GPA of 4.00 in Fall 2024-25.
 image: images/deans-list.jpg
 
+title: Digital Financial Mastery
+image: images/digital-financial-mastery.jpg
+place: Online course, 10 Minute School and bKash
+date: Oct 2025
+summary: Income and budgeting, saving and investing, consumer skills and financial ethics.
+
 title: IT Essentials
 image: images/cisco-it-essentials.jpg
 place: Cisco Networking Academy
 date: Aug 2023
 summary: Computer hardware, Windows support, networking and basic security.
-
-title: Digital Financial Mastery
-place: Online course, 10 Minute School and bKash
-date: Oct 2025
 
 
 # Volunteering
