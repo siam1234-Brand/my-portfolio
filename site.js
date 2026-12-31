@@ -1,6 +1,6 @@
 // Reads content.txt and builds the page. You do not need to edit this file.
 {
-const KEYS=['name','intro','now','linkedin','github','email','cv','title','link','place','role','award','date','summary','figure','figure note','built with','image','list'];
+const KEYS=['name','photo','intro','now','linkedin','github','email','cv','title','link','place','role','award','date','summary','figure','figure note','built with','image','list'];
 
 // content.txt -> [{name:'Papers', items:[{title:'...'}]}]
 function read(text){
@@ -56,6 +56,7 @@ const draw={
 function build(parts){
   const me=(parts.find(p=>/^about$/i.test(p.name))?.items||[])[0]||{},$=i=>document.getElementById(i);
   if(me.name){$('name').textContent=me.name;document.title=me.name}
+  if(me.photo){const i=el('img','face');i.src=safe(me.photo);i.alt='Photo of '+(me.name||'me');$('name').before(i);$('top').classList.add('with-photo')}
   if(me.intro)$('intro').textContent=me.intro;
   $('now').textContent=$('ask').textContent=me.now||'';
   for(const id of['links','links2']){

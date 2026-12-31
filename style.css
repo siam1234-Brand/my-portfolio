@@ -35,6 +35,9 @@ nav .me{font:600 24px/1 var(--serif)}
 #nav{display:flex;flex-wrap:wrap;gap:0 20px}
 .intro{align-self:center;padding-block:clamp(20px,5vw,56px) clamp(32px,6vw,80px);display:grid;gap:20px}
 h1{font-size:clamp(38px,5.1vw,60px);line-height:1.03}
+/* Photo: beside the name on a wide screen, above it on a phone */
+.face{width:124px;aspect-ratio:10/13;object-fit:cover;object-position:top;background:#fff;border:4px solid #fff;border-radius:3px}
+@media(min-width:1080px){.with-photo{grid-template-columns:124px minmax(0,1fr);column-gap:26px}.with-photo h1{align-self:end;font-size:clamp(40px,3.9vw,50px)}.with-photo>p{grid-column:1/-1}}
 #intro{font-size:19px;line-height:1.55}
 #now{border-left:0;font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:10px}

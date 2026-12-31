@@ -13,6 +13,8 @@
 # About
 name: Md. Mahabubur Rahaman Siam
 intro: I study how datasets can mislead machine learning models, with a focus on security and healthcare. I am a final-year Computer Science and Engineering student at American International University-Bangladesh in Dhaka.
+// Your picture. To change it, upload a new one to the images folder and write its name here.
+photo: images/siam.jpg
 now: I am looking for a research-based Master's position starting in Fall 2027.
 linkedin: https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380
 github: https://github.com/siam1234-Brand
