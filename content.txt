@@ -13,7 +13,7 @@
 # About
 name: Md. Mahabubur Rahaman Siam
 tagline: Final-year CSE student, award-winning researcher, and software and ML developer
-summary: CGPA 3.88/4.00, two peer-reviewed conference papers, and an ICT internship at NCC Bank PLC.
+summary: CGPA 3.88/4.00, two peer-reviewed conference papers, and a completed ICT internship at NCC Bank PLC.
 // Separate the badges with ; The first one is gold and opens the badge link.
 badges: Outstanding Paper Award, IEEE CSDE 2026; Dean's List, four times
 badge link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
