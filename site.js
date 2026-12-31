@@ -1,6 +1,6 @@
 // Reads content.txt and builds the page. You do not need to edit this file.
 {
-const KEYS=['name','photo','role','place','intro','now','linkedin','github','email','cv','title','authors','link','code','paper','demo','award','date','summary','figure','figure note','built with','image','list'];
+const KEYS=['name','photo','role','place','intro','now','linkedin','github','email','cv','title','authors','link','code','paper','press','demo','award','date','summary','figure','figure note','built with','image','list'];
 
 // content.txt -> [{name:'Projects', items:[{title:'...'}]}]
 function read(text){
@@ -35,7 +35,7 @@ function papers(box,p){for(const it of p.items){
   if(it.place||it.role)a.append(el('p','meta',joined(it.place,it.role)));
   if(it.award)a.append(el('p','award',it.award));
   if(it.summary)a.append(el('p','',it.summary));
-  if(it.paper||it.code){const g=el('p','go');if(it.paper)g.append(link(it.paper,'Read the paper'));if(it.code)g.append(link(it.code,'Code and results'));a.append(g)}
+  if(it.paper||it.code||it.press){const g=el('p','go');if(it.paper)g.append(link(it.paper,'Read the paper'));if(it.code)g.append(link(it.code,'Code and results'));if(it.press)g.append(link(it.press,'University news'));a.append(g)}
   if(it.demo){const d=$('demo');d.hidden=false;a.append(d)}
   box.append(a)}}
 function projects(box,p){const g=el('div','grid');for(const it of p.items){

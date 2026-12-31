@@ -51,6 +51,7 @@ place: 11th IEEE Asia-Pacific Conference on Computer Science and Data Engineerin
 award: Outstanding Paper Award
 summary: Recovery is only seen while a patient is still in hospital. Using 17,895 rehabilitation stays, this survival analysis separates how much of a prediction is about recovery and how much is about the day of discharge.
 code: https://github.com/siam1234-Brand/TBIMS-MACHINE
+press: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
 
 
 # Work in progress
@@ -64,6 +65,7 @@ title: Presented the Shortcut Index paper at ICCIT 2026
 date: Dec 2026
 
 title: Our paper on post-traumatic amnesia won the Outstanding Paper Award at IEEE CSDE 2026
+link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
 date: Nov 2026
 
 title: Started an internship in the ICT Division of NCC Bank PLC
@@ -125,6 +127,7 @@ date: 2020
 
 # Awards and certificates
 title: Outstanding Paper Award
+link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
 place: IEEE CSDE 2026
 date: Nov 2026
 
