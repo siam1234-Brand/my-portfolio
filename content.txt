@@ -204,6 +204,12 @@ date: Nov 2026
 image: images/fastrobox-2026.jpg
 summary: Certificate of participation.
 
+title: Project Showing, FastRoboX 1.0
+place: National Robotics Competition, IEEE BUBT Student Branch and BUBT
+date: Nov 2026
+image: images/fastrobox-2026-project.jpg
+summary: Certificate of participation.
+
 title: Digital Financial Mastery
 place: Online course, 10 Minute School and bKash
 date: Oct 2025
