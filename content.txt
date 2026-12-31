@@ -121,6 +121,25 @@ tags: C++, OpenGL
 image: images/journey.jpg
 summary: Three animated scenes from school to university, drawn entirely in code. Group project.
 
+title: Personal Expense Tracker
+code: https://github.com/siam1234-Brand/expense-tracker
+tags: Python, Tkinter, NumPy
+summary: Offline desktop application for income, expenses and monthly budgets, with charts and reports.
+
+title: Freight Forwarder Management System
+code: https://github.com/siam1234-Brand/DATA-BASE_PROJECT
+tags: Oracle 10g, SQL
+summary: Database for a logistics company, from ER diagram to third normal form and tested queries. Team of four.
+
+title: Delivery System: requirements, design and testing
+code: https://github.com/siam1234-Brand/software-project
+tags: SRS, UML, Figma
+summary: Requirements specification, use case, class and activity diagrams, and test cases. Group project.
+
+title: Cloth Management System
+tags: Java, Swing
+summary: Inventory system for stock, billing and user operations, built with object-oriented design.
+
 
 # Experience
 title: IT Intern, ICT Operations
@@ -189,10 +208,18 @@ date: Aug 2023
 image: images/cisco-it-essentials.jpg
 
 
-# Volunteering
+# Volunteering and activities
 title: Volunteer, Local Food Bank
 place: Cumilla
 date: Since Mar 2018
 
 title: Member, Bangladesh YoungStar Social Organization
 date: Since May 2019
+
+title: Participant, EEE Electronic Fest and Robotics Fest
+place: AIUB
+date: 2025
+
+title: Participant, Math and Science Olympiad
+place: Bhasha Soinik Ajitguha College, Cumilla
+date: 2020 to 2021

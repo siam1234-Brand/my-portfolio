@@ -104,7 +104,7 @@ const draw={
 
 function build(parts){
   me=(parts.find(p=>/^about$/i.test(p.name))?.items||[])[0]||{};
-  if(me.name){$('name').textContent=me.name;document.title=me.name}
+  if(me.name)$('name').textContent=me.name;
   for(const k of['tagline','summary'])if(me[k])$(k).textContent=me[k];
   $('available').textContent=me.available||'';
   if(!me.photo)$('photo').remove();else if($('photo').getAttribute('src')!==me.photo)$('photo').src=safe(me.photo);
@@ -119,7 +119,7 @@ function build(parts){
     for(const[k,t,s]of cvs){const a=link(me[k],t);a.append(el('span','',s));m.lastElementChild.append(a)}}
   $('fine').textContent='© '+new Date().getFullYear()+' '+(me.name||'');
 
-  const main=$('main'),nav=$('nav'),seen=[];
+  const main=$('main'),nav=$('nav'),seen=[];main.replaceChildren();
   for(const p of parts){
     const kind=p.name.toLowerCase();if(kind==='about'||!p.items.length)continue;
     const s=el('section','part'),w=el('div','wrap'),box=el('div','body');s.id=idOf(p.name);
@@ -160,5 +160,5 @@ function move(){const v=+cut.value;bar.setAttribute('x1',v);bar.setAttribute('x2
 cut.addEventListener('input',move);move();
 
 fetch('content.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.text()}).then(t=>build(read(t)))
-  .catch(()=>{const p=el('p','wrap','The text of this page could not be loaded. Please reload, or visit ');p.append(link('https://github.com/siam1234-Brand','my GitHub profile'),'.');$('main').append(p)});
+  .catch(()=>{if($('main').children.length)return;const p=el('p','wrap','The text of this page could not be loaded. Please reload, or visit ');p.append(link('https://github.com/siam1234-Brand','my GitHub profile'),'.');$('main').append(p)});
 }

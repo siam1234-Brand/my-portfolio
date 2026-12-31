@@ -101,3 +101,11 @@ summary: One or two sentences.
 ## Netlify-তে দিতে চাইলে
 
 Netlify-তে নতুন সাইট বানানোর সময় GitHub থেকে এই রিপোটা import করুন। Build command ফাঁকা রাখুন, আর Publish directory-তে `.` দিন।
+
+## Google-এ সাইট আনা
+
+1. [Google Search Console](https://search.google.com/search-console)-এ নিজের Gmail দিয়ে ঢুকুন।
+2. **URL prefix** বেছে এই ঠিকানা দিন: `https://siam1234-brand.github.io/my-portfolio/`
+3. যাচাইয়ের জন্য **HTML tag** বেছে নিন। যে লাইনটা দেবে, সেটা `index.html`-এ `<head>`-এর ঠিক নিচে বসিয়ে Commit করুন। এক-দুই মিনিট পরে **Verify** চাপুন।
+4. **Sitemaps**-এ গিয়ে `sitemap.xml` জমা দিন।
+5. ওপরের **URL inspection** বক্সে সাইটের ঠিকানা দিয়ে **Request indexing** চাপুন।
