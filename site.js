@@ -1,6 +1,6 @@
 // Reads content.txt and builds the page. You do not need to edit this file.
 {
-const KEYS=['name','photo','role','place','intro','now','linkedin','github','email','cv','title','authors','link','code','paper','press','demo','award','date','summary','figure','figure note','built with','image','list'];
+const KEYS=['name','photo','role','place','intro','now','linkedin','github','email','cv','title','authors','link','code','paper','press','demo','award','date','summary','figure','figure note','built with','image','caption','list'];
 
 // content.txt -> [{name:'Projects', items:[{title:'...'}]}]
 function read(text){
@@ -36,6 +36,7 @@ function papers(box,p){for(const it of p.items){
   if(it.award)a.append(el('p','award',it.award));
   if(it.summary)a.append(el('p','',it.summary));
   if(it.paper||it.code||it.press){const g=el('p','go');if(it.paper)g.append(link(it.paper,'Read the paper'));if(it.code)g.append(link(it.code,'Code and results'));if(it.press)g.append(link(it.press,'University news'));a.append(g)}
+  if(it.image){const f=el('figure','shot'),i=el('img'),k=link(it.image,'');i.src=safe(it.image);i.alt=it.caption||'Picture for '+it.title;i.loading='lazy';k.append(i);f.append(k);if(it.caption)f.append(el('figcaption','',it.caption));const t=el('div');t.append(...a.childNodes);a.append(t,f);a.classList.add('has-shot')}
   if(it.demo){const d=$('demo');d.hidden=false;a.append(d)}
   box.append(a)}}
 function projects(box,p){const g=el('div','grid');for(const it of p.items){

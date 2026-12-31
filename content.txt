@@ -47,11 +47,13 @@ demo: yes
 
 title: Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and How Much Is Discharge Timing?
 authors: Mohammad Ali Masud, Md. Mahabubur Rahaman Siam, Sanjida Afrin Bristi, Abdullah Al Shaihid Mahem, Sharfuddin Mahmood
-place: 11th IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE 2026)
+place: 11th IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE 2026), Cox's Bazar, Bangladesh, 1 to 3 November 2026
 award: Outstanding Paper Award
 summary: Recovery is only seen while a patient is still in hospital. Using 17,895 rehabilitation stays, this survival analysis separates how much of a prediction is about recovery and how much is about the day of discharge.
 code: https://github.com/siam1234-Brand/TBIMS-MACHINE
 press: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
+image: images/csde-certificate.jpg
+caption: Certificate of presentation, IEEE CSDE 2026
 
 
 # Work in progress
