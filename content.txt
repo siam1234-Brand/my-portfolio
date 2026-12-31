@@ -116,7 +116,7 @@ summary: Workstation setup, Windows upgrades, printer support and domain trouble
 title: BSc in Computer Science and Engineering
 place: American International University-Bangladesh (AIUB), Dhaka
 date: Expected Feb 2027
-summary: CGPA 3.88/4.00
+summary: Major in Information Systems. CGPA 3.88/4.00. A+ in Machine Learning, Artificial Intelligence, Introduction to Data Science, Algorithms and Research Methodology.
 
 title: Higher Secondary Certificate
 place: Bhasha Soinik Ajitguha College, Cumilla
