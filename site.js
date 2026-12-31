@@ -54,6 +54,7 @@ function other(box,p){for(const it of p.items){
   if(it.list)d.append(el('p','',it.list));
   if(it.summary)d.append(el('p','',it.summary));
   if(d.childNodes.length)r.append(d);
+  if(it.image){const k=link(it.image,''),i=el('img');k.className='thumb';i.src=safe(it.image);i.alt='Certificate: '+it.title;i.loading='lazy';k.append(i);r.append(k);r.classList.add('has-thumb')}
   box.append(r)}}
 const draw={'research interests':interests,news,publications:papers,research:papers,projects};
 

@@ -116,7 +116,7 @@ summary: Workstation setup, Windows upgrades, printer support and domain trouble
 title: BSc in Computer Science and Engineering
 place: American International University-Bangladesh (AIUB), Dhaka
 date: Expected Feb 2027
-summary: CGPA 3.88/4.00. Dean's List four times.
+summary: CGPA 3.88/4.00
 
 title: Higher Secondary Certificate
 place: Bhasha Soinik Ajitguha College, Cumilla
@@ -133,8 +133,13 @@ link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csd
 place: IEEE CSDE 2026
 date: Nov 2026
 
+title: Dean's List Honors, four times
+place: Faculty of Science and Technology, AIUB
+summary: The certificate shown is for a GPA of 4.00 in Fall 2024-25.
+image: images/deans-list.jpg
+
 title: IT Essentials
-link: images/cisco-it-essentials.jpg
+image: images/cisco-it-essentials.jpg
 place: Cisco Networking Academy
 date: Aug 2023
 summary: Computer hardware, Windows support, networking and basic security.
