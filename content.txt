@@ -79,9 +79,9 @@ demo: yes
 title: ICT asset management system
 context: Built with a fellow intern at NCC Bank PLC
 problem: A bank has to know who holds each computer and printer, and every new request needs a recorded approval.
-architecture: Web and desktop applications over shared business and data layers, with four user roles and a maker-checker workflow: one person raises a request and another approves it.
-impact: One register for assets, requests and approvals, tested with every role.
-tags: C#, ASP.NET Core 8, Razor Pages, WPF, SQL Server
+architecture: Web and desktop applications over shared business and data layers, with role-based access and a maker-checker workflow: one person raises a request and another approves it.
+impact: One register for assets, requests and approvals, tested for each user role.
+tags: C#, ASP.NET Core, Razor Pages, WPF, SQL Server
 note: Internal bank project, so the code is not public.
 
 title: The Shortcut Index toolkit
@@ -126,7 +126,7 @@ summary: Three animated scenes from school to university, drawn entirely in code
 title: IT Intern, ICT Operations
 place: NCC Bank PLC, Head Office, Dhaka
 date: Oct 2026 to Dec 2026
-summary: Set up workstations, upgraded Windows, supported printers, and fixed Active Directory domain problems for bank staff. Co-developed the asset management system above.
+summary: Co-developed the asset management system above. Prepared workstations for bank staff, upgraded operating systems, resolved domain trust and printer faults, and verified Windows security updates and ICT assets.
 
 title: Private tutor, SSC Science
 // Add the dates like this:  date: Jan 2023 to Dec 2025
