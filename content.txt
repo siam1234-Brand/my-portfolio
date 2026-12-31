@@ -18,8 +18,7 @@ photo: images/siam.jpg
 now: I am looking for a research-based Master's position starting in Fall 2027.
 linkedin: https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380
 github: https://github.com/siam1234-Brand
-// Write your address after "email:" to show it on the site.
-email:
+email: md.mahabuburrahmansiam@gmail.com
 // Upload a PDF to this repository and write its file name here, for example cv.pdf
 cv:
 
@@ -101,7 +100,7 @@ summary: Workstation setup, Windows upgrades, printer support and domain trouble
 title: BSc in Computer Science and Engineering
 place: American International University-Bangladesh (AIUB), Dhaka
 date: Expected Feb 2027
-summary: Dean's List four times.
+summary: CGPA 3.88/4.00. Dean's List four times.
 
 title: Higher Secondary Certificate
 place: Bhasha Soinik Ajitguha College, Cumilla
