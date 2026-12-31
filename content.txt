@@ -133,9 +133,15 @@ link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csd
 place: IEEE CSDE 2026
 date: Nov 2026
 
-title: Cisco IT Essentials
+title: IT Essentials
+link: images/cisco-it-essentials.jpg
 place: Cisco Networking Academy
 date: Aug 2023
+summary: Computer hardware, Windows support, networking and basic security.
+
+title: Digital Financial Mastery
+place: Online course, 10 Minute School and bKash
+date: Oct 2025
 
 
 # Volunteering
