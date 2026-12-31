@@ -25,7 +25,8 @@ function read(text){
 const $=i=>document.getElementById(i);
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
 const safe=u=>/^(https?:|mailto:)/i.test(u)||!/^[a-z]+:/i.test(u)?u:'#';
-const link=(u,text,cls)=>{const a=el('a',cls,text);a.href=safe(u);return a};
+// Links to other pages and files open in a new tab. Links inside this page and email links do not.
+const link=(u,text,cls)=>{const a=el('a',cls,text);a.href=safe(u);if(!/^(#|mailto:)/i.test(u)){a.target='_blank';a.rel='noopener'}return a};
 const split=(s,by=',')=>s.split(by).map(x=>x.trim()).filter(Boolean);
 const heading=it=>{const h=el('h3'),u=it.link||'';h.append(u?link(u,it.title):it.title||'');return h};
 const tags=s=>{const u=el('ul','tags');for(const t of split(s))u.append(el('li','',t));return u};
