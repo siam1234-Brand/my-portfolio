@@ -17,74 +17,87 @@
 - `title:` দিয়ে সেই ভাগে নতুন একটা জিনিস শুরু হয়।
 - যে লাইন দরকার নেই, পুরো লাইনটা মুছে দিন।
 
-## নতুন প্রজেক্ট যোগ করা
+## পেপারের DOI যোগ করা
 
-`# Projects`-এর নিচে এটা বসিয়ে নিজের তথ্য লিখুন:
+content.txt-এ সেই পেপারের নিচে এই লাইনটা বসান:
+
+```
+doi: https://doi.org/10.1109/...
+```
+
+তখন "Paper (DOI)" বাটন নিজে থেকে আসবে, "DOI to follow" লেখাটা চলে যাবে, আর BibTeX-এও DOI বসে যাবে।
+
+## নতুন পেপার যোগ করা
+
+`# Research`-এর নিচে বসান:
+
+```
+title: Paper title
+venue: IEEE ... 2027
+authors: Md. Mahabubur Rahaman Siam, Co-author Name
+conference: Full name of the conference
+location: City, Country
+year: 2027
+month: jan
+summary: One sentence about what the paper adds.
+tags: Python, Machine learning
+code: https://github.com/...
+cite as: siam2027name
+```
+
+BibTeX এই লাইনগুলো থেকে নিজে তৈরি হয়। পুরস্কার থাকলে `award:` লাইন দিন।
+
+## Google Scholar আর ORCID
+
+content.txt-এর `# About`-এ `// scholar:` আর `// orcid:` লাইন দুটো আছে। নিজের লিংক বসিয়ে সামনের `//` মুছে দিন, আইকন চলে আসবে।
+
+## প্রজেক্ট যোগ করা
+
+বড় প্রজেক্ট (কার্ডে দেখাবে):
 
 ```
 title: Project name
-link: https://github.com/siam1234-Brand/repository-name
-built with: Python
+problem: What was wrong or missing.
+architecture: How it is built.
+impact: What it achieved.
+tags: Python, SQL Server
+code: https://github.com/siam1234-Brand/repository-name
+```
+
+ছোট প্রজেক্ট ("More projects"-এ দেখাবে):
+
+```
+title: Project name
+code: https://github.com/siam1234-Brand/repository-name
+tags: Python
 image: images/my-picture.jpg
-summary: One or two sentences about the project.
+summary: One or two sentences.
 ```
 
-ছবি না থাকলে `image:` লাইনটা বাদ দিন।
+## CV বদলানো
 
-## নতুন খবর যোগ করা
+নতুন PDF [এখানে আপলোড](https://github.com/siam1234-Brand/my-portfolio/upload/main) করুন, নাম হুবহু রাখুন:
 
-`# News`-এর ঠিক নিচে বসান, তাহলে সবার আগে দেখাবে:
+- `Siam-CV.pdf` হলো Academic CV
+- `Siam-Resume.pdf` হলো Software/ML Resume
 
-```
-title: What happened
-date: Jan 2027
-```
+সাইটটা সবাই দেখতে পায়, তাই এই দুটো ফাইলে ফোন নম্বর রাখা হয়নি।
 
 ## ছবি যোগ করা
 
 1. [images ফোল্ডারে আপলোড](https://github.com/siam1234-Brand/my-portfolio/upload/main/images) লিংকে গিয়ে ছবি দিন।
 2. content.txt-এ লিখুন `image: images/ছবির-নাম.jpg`। নাম হুবহু মিলতে হবে, ছোট-বড় হাতের অক্ষরসহ।
 
-## নিজের ছবি বদলানো
+নিজের ছবি বদলাতে `photo:` লাইনে নতুন ফাইলের নাম লিখুন।
 
-`images` ফোল্ডারে নতুন ছবি আপলোড করে content.txt-এর `photo:` লাইনে ফাইলের নাম লিখুন। ছবি সরাতে চাইলে লাইনটা মুছে দিন।
+## যোগাযোগের লিংক
 
-## ইমেইল আর CV যোগ করা
-
-- ইমেইল: `email:`-এর পরের ঠিকানাটা বদলান।
-- CV: নতুন PDF-এর নাম `Siam-CV.pdf` রেখে [এখানে আপলোড](https://github.com/siam1234-Brand/my-portfolio/upload/main) করুন, পুরোনোটা বদলে যাবে। সাইটের CV-তে ফোন নম্বর নেই, কারণ সাইটটা সবাই দেখতে পায়।
-
-## নতুন পেপার যোগ করা
-
-`# Publications`-এর নিচে বসান:
-
-```
-title: Paper title
-authors: Md. Mahabubur Rahaman Siam, Co-author Name
-place: Conference or journal name
-summary: One or two sentences.
-paper: https://doi.org/...
-code: https://github.com/...
-```
-
-`paper:` লাইনে DOI দিলে "Read the paper" লিংক দেখাবে। না থাকলে লাইনটা বাদ দিন। বিশ্ববিদ্যালয়ের খবরের লিংক থাকলে `press:` লাইনে দিন।
-
-## নতুন ভাগ যোগ করা
-
-যেমন পড়ানোর অভিজ্ঞতা:
-
-```
-# Teaching
-title: Lab assistant
-place: AIUB
-date: 2027
-summary: What you did.
-```
+`whatsapp:`, `teams:` আর `facebook:` লাইনগুলো শুধু Contact অংশে দেখায়। কোনোটা না চাইলে লাইনটা মুছে দিন।
 
 ## রং বদলানো
 
-[style.css](./style.css)-এর ওপরের দিকে রংগুলো আছে। `--field` হলো নীল রংটা।
+[style.css](./style.css)-এর ওপরের দিকে রংগুলো আছে। `light-dark(A, B)`-তে A হলো হালকা মোডের রং, B গাঢ় মোডের।
 
-## Google Sites-এ দেখানো
+## Netlify-তে দিতে চাইলে
 
-Google Sites-এ **Insert > Embed > By URL**-এ গিয়ে সাইটের লিংক বসান। এরপর GitHub-এ বদলালে সেখানেও বদলে যাবে।
+Netlify-তে নতুন সাইট বানানোর সময় GitHub থেকে এই রিপোটা import করুন। Build command ফাঁকা রাখুন, আর Publish directory-তে `.` দিন।

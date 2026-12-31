@@ -12,110 +12,131 @@
 
 # About
 name: Md. Mahabubur Rahaman Siam
-role: Final-year BSc student in Computer Science and Engineering
-place: American International University-Bangladesh (AIUB), Dhaka
-intro: I study how datasets can mislead machine learning models, and how to check that a good score is real. My work so far covers phishing detection, patient recovery and medical images.
-// Your picture. To change it, upload a new one to the images folder and write its name here.
+tagline: Final-year CSE student, award-winning researcher, and software and ML developer
+summary: CGPA 3.88/4.00, two peer-reviewed conference papers, and an ICT internship at NCC Bank PLC.
+// Separate the badges with ; The first one is gold and opens the badge link.
+badges: Outstanding Paper Award, IEEE CSDE 2026; Dean's List, four times
+badge link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
 photo: images/siam.jpg
-now: I am looking for a research-based Master's position starting in Fall 2027.
-linkedin: https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380
-github: https://github.com/siam1234-Brand
+available: Open to M.Sc. research opportunities (2027) and software or ML roles.
 email: md.mahabuburrahmansiam@gmail.com
-// To change the CV, upload a new PDF with the same name.
-cv: Siam-CV.pdf
+github: https://github.com/siam1234-Brand
+linkedin: https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380
+// These three show only in the Contact part at the bottom:
+whatsapp: Siam_1234
+teams: 23-51706-2@student.aiub.edu
+facebook: https://www.facebook.com/siam1234Brand
+// Remove the // in front of these two lines after adding your own links:
+// scholar: https://scholar.google.com/citations?user=YOUR-ID
+// orcid: https://orcid.org/0000-0000-0000-0000
+// To change a CV, upload a new PDF with the same name.
+academic cv: Siam-CV.pdf
+resume: Siam-Resume.pdf
 
 
-# Research interests
-title: Dataset quality
-summary: Finding shortcuts that let a model score well without learning the task.
+# Research
+intro: I study how datasets can mislead machine learning models, and how to check that a good score is real. My work covers security data, patient recovery and medical images.
 
-title: Machine learning for security
-summary: Phishing detection, and testing models on data from other sources.
-
-title: Machine learning for healthcare
-summary: Survival analysis of patient recovery, and breast cancer images.
-
-
-# Publications
-title: Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index
-authors: Md. Mahabubur Rahaman Siam, Soumik Das Dipon, Sayma Rahman Shanta
-place: 29th International Conference on Computer and Information Technology (ICCIT 2026)
-summary: Some phishing datasets can be solved with one simple rule, so a high score says little about the model. This paper gives a score from 0 to 1 that finds such datasets and names the rule responsible.
-code: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
-// When the paper has a DOI, add a line here:  paper: https://doi.org/...
-demo: yes
+title: Breast cancer subtype classification from histopathology images
+status: Undergraduate thesis, in progress
+summary: Tests whether a model trained on tissue images from one source still recognises breast cancer subtypes in images from other sources.
+datasets: BRACS, BACH, BreakHis
+encoders: ResNet-50, UNI2-h
+aggregation: Attention-based multiple instance learning (ABMIL)
 
 title: Predicting Emergence from Post-Traumatic Amnesia Within Inpatient Rehabilitation: How Much Is Recovery and How Much Is Discharge Timing?
-authors: Mohammad Ali Masud, Md. Mahabubur Rahaman Siam, Sanjida Afrin Bristi, Abdullah Al Shaihid Mahem, Sharfuddin Mahmood
-place: 11th IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE 2026), Cox's Bazar, Bangladesh, 1 to 3 November 2026
+venue: IEEE CSDE 2026
 award: Outstanding Paper Award
-summary: Recovery is only seen while a patient is still in hospital. Using 17,895 rehabilitation stays, this survival analysis separates how much of a prediction is about recovery and how much is about the day of discharge.
+authors: Mohammad Ali Masud, Md. Mahabubur Rahaman Siam, Sanjida Afrin Bristi, Abdullah Al Shaihid Mahem, Sharfuddin Mahmood
+conference: 11th IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE 2026)
+location: Cox's Bazar, Bangladesh
+year: 2026
+month: nov
+summary: Shows, on 17,895 rehabilitation stays, that a model of discharge timing alone already reaches a C-index of 0.793, against 0.857 for the full recovery model.
+tags: Survival analysis, XGBoost, Healthcare
 code: https://github.com/siam1234-Brand/TBIMS-MACHINE
+// When the paper has a DOI, add a line here:  doi: https://doi.org/...
 press: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
-image: images/csde-certificate.jpg
-caption: Certificate of presentation, IEEE CSDE 2026
+certificate: images/csde-certificate.jpg
+cite as: masud2026emergence
 
-
-# Work in progress
-title: Breast cancer subtypes in histopathology images
-place: Undergraduate thesis
-summary: Classifying breast cancer subtypes from microscope images, with separate datasets kept for external validation.
-
-
-# News
-title: Presented the Shortcut Index paper at ICCIT 2026
-date: Dec 2026
-
-title: Our paper on post-traumatic amnesia won the Outstanding Paper Award at IEEE CSDE 2026
-link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
-date: Nov 2026
-
-title: Started an internship in the ICT Division of NCC Bank PLC
-date: Oct 2026
+title: Measuring Shortcut Contamination in Phishing Corpora: The Shortcut Index
+venue: ICCIT 2026
+authors: Md. Mahabubur Rahaman Siam, Soumik Das Dipon, Sayma Rahman Shanta
+conference: 29th International Conference on Computer and Information Technology (ICCIT 2026)
+location: Cox's Bazar, Bangladesh
+year: 2026
+month: dec
+summary: Introduces a score from 0 to 1 that finds phishing datasets which one simple rule can solve, and names the rule responsible.
+tags: Dataset quality, Phishing detection, Python
+code: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
+// When the paper has a DOI, add a line here:  doi: https://doi.org/...
+cite as: siam2026shortcut
+demo: yes
 
 
 # Projects
-title: Student Dropout Prediction
-link: https://github.com/siam1234-Brand/python-Final-Project-
-built with: Python, scikit-learn
-image: images/dropout.png
-summary: Predicts whether a student drops out, stays enrolled or graduates, using data on 4,424 students. The random forest reaches a macro-F1 of 0.70 on unseen students, against 0.22 for the baseline. I handled model training, cross-validation and evaluation in a team of four.
+title: ICT asset management system
+context: Built with a fellow intern at NCC Bank PLC
+problem: A bank has to know who holds each computer and printer, and every new request needs a recorded approval.
+architecture: Web and desktop applications over shared business and data layers, with four user roles and a maker-checker workflow: one person raises a request and another approves it.
+impact: One register for assets, requests and approvals, tested with every role.
+tags: C#, ASP.NET Core 8, Razor Pages, WPF, SQL Server
+note: Internal bank project, so the code is not public.
 
-title: Journey of a Student Life
-link: https://github.com/siam1234-Brand/GRAPHICS-PROJECT.
-built with: C++, OpenGL
-image: images/journey.jpg
-summary: Three animated scenes from school to university, drawn entirely in code. Group project.
+title: The Shortcut Index toolkit
+context: Open-source code behind the ICCIT 2026 paper
+problem: A phishing detector can score almost perfectly by using one accidental clue in its dataset, then fail on new data.
+architecture: A Python library and command line tool that combine a threshold rule, clustering and association rules, with tests and a Colab demo.
+impact: On synthetic datasets with known shortcuts, it separates contaminated from clean data with an AUROC of 0.89.
+tags: Python, scikit-learn, pandas, SciPy
+code: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
+
+title: Student Dropout Prediction
+code: https://github.com/siam1234-Brand/python-Final-Project-
+tags: Python, scikit-learn
+image: images/dropout.png
+summary: Predicts dropout, enrolment or graduation for 4,424 students. Macro-F1 of 0.70 on unseen students, against 0.22 for the baseline. I handled training, cross-validation and evaluation in a team of four.
 
 title: Delivery Management System
-link: https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project
-built with: C#, SQL Server
+code: https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project
+tags: C#, SQL Server
 image: images/delivery.jpg
 summary: Desktop application for shipments, payments and tracking, with a workspace for each role. Group project.
 
 title: Computer Network Configuration
-link: https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot
-built with: Cisco Packet Tracer
+code: https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot
+tags: Cisco Packet Tracer
 image: images/network.jpg
 summary: Working simulations of DHCP, DNS, web and email servers, VLAN routing and IoT devices. Team of two.
 
 title: Hospital Appointment and Management System
-link: https://github.com/siam1234-Brand/hospital_appointment_project
-built with: PHP, MySQL
+code: https://github.com/siam1234-Brand/hospital_appointment_project
+tags: PHP, MySQL
 summary: Admin module for doctors, staff, patients, appointments and billing. Group project.
+
+title: Journey of a Student Life
+code: https://github.com/siam1234-Brand/GRAPHICS-PROJECT.
+tags: C++, OpenGL
+image: images/journey.jpg
+summary: Three animated scenes from school to university, drawn entirely in code. Group project.
 
 
 # Experience
-title: IT Intern, ICT Division
+title: IT Intern, ICT Operations
 place: NCC Bank PLC, Head Office, Dhaka
 date: Oct 2026 to Dec 2026
-summary: Workstation setup, Windows upgrades, printer support and domain troubleshooting for bank staff.
+summary: Set up workstations, upgraded Windows, supported printers, and fixed Active Directory domain problems for bank staff. Co-developed the asset management system above.
+
+title: Private tutor, SSC Science
+// Add the dates like this:  date: Jan 2023 to Dec 2025
+summary: Taught science subjects to Secondary School Certificate students.
 
 
 # Education
-title: BSc in Computer Science and Engineering
+title: B.Sc. in Computer Science and Engineering
 place: American International University-Bangladesh (AIUB), Dhaka
-date: Expected Feb 2027
+date: Expected Mar 2027
 summary: Major in Information Systems. CGPA 3.88/4.00. Coursework includes Machine Learning, Artificial Intelligence, Data Science, Algorithms and Research Methodology.
 
 title: Higher Secondary Certificate
@@ -127,28 +148,45 @@ place: Cumilla Modern High School, Cumilla
 date: 2020
 
 
+# Skills
+title: AI, ML and data science
+languages: Python, R, SQL
+tools: scikit-learn, XGBoost, PyTorch, pandas, NumPy, SciPy, Matplotlib
+methods: Cross-validation, External validation, Survival analysis, Dataset auditing
+
+title: Software and web development
+languages: C#, Java, C++, PHP, JavaScript
+tools: ASP.NET Core, WPF, Windows Forms, SQL Server, MySQL, Oracle 10g, Git
+methods: Three-tier architecture, Role-based access, Database design, UML
+
+title: Systems and networking
+languages: Windows, Windows domain, Linux basics
+tools: Active Directory, Cisco Packet Tracer
+methods: OS deployment, Patch management, Subnetting, DHCP, VLAN routing, IT asset management
+
+
 # Awards and certificates
 title: Outstanding Paper Award
 link: https://www.aiub.edu/aiub-students-win-outstanding-paper-award-at-ieee-csde-2026
 place: IEEE CSDE 2026
 date: Nov 2026
+image: images/csde-certificate.jpg
+summary: The picture shows the certificate of presentation.
 
 title: Dean's List Honors, four times
 place: Faculty of Science and Technology, AIUB
-summary: The certificate shown is for a GPA of 4.00 in Fall 2024-25.
 image: images/deans-list.jpg
+summary: The picture shows the certificate for Fall 2024-25.
 
 title: Digital Financial Mastery
-image: images/digital-financial-mastery.jpg
 place: Online course, 10 Minute School and bKash
 date: Oct 2025
-summary: Income and budgeting, saving and investing, consumer skills and financial ethics.
+image: images/digital-financial-mastery.jpg
 
 title: IT Essentials
-image: images/cisco-it-essentials.jpg
 place: Cisco Networking Academy
 date: Aug 2023
-summary: Computer hardware, Windows support, networking and basic security.
+image: images/cisco-it-essentials.jpg
 
 
 # Volunteering
@@ -158,17 +196,3 @@ date: Since Mar 2018
 
 title: Member, Bangladesh YoungStar Social Organization
 date: Since May 2019
-
-
-# Skills
-title: Programming
-list: Python, C#, Java, C++, PHP, JavaScript, SQL, R
-
-title: Web and desktop
-list: ASP.NET Core, PHP (MVC), HTML, CSS, WPF, Windows Forms
-
-title: Databases
-list: Microsoft SQL Server, MySQL, Oracle 10g
-
-title: Systems and networks
-list: Windows deployment, Active Directory, Linux basics, Cisco Packet Tracer

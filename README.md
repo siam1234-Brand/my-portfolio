@@ -16,8 +16,9 @@ My research, projects and experience on one page
 |---|---|
 | [`content.txt`](./content.txt) | All the text of the site. This is the only file to edit for updates. |
 | [`images/`](./images) | Photo and project pictures |
+| `Siam-CV.pdf`, `Siam-Resume.pdf` | Academic CV and software/ML resume, without a phone number |
 | `index.html`, `style.css`, `site.js` | Page structure, look, and the script that builds the page from `content.txt` |
-| `fonts/` | Spectral and Instrument Sans, both under the SIL Open Font License |
+| `fonts/` | Inter and JetBrains Mono, both under the SIL Open Font License |
 
 There is no build step. GitHub Pages serves the files as they are.
 
