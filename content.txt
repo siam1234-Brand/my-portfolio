@@ -94,30 +94,30 @@ tags: Python, scikit-learn, pandas, SciPy
 code: https://github.com/siam1234-Brand/Measuring-Shortcut-Contamination-in-Phishing-Corpora-The-Shortcut-Index
 
 title: Student Dropout Prediction
-code: https://github.com/siam1234-Brand/python-Final-Project-
+code: https://github.com/siam1234-Brand/student-dropout-prediction
 tags: Python, scikit-learn
 image: images/dropout.png
 summary: Predicts dropout, enrolment or graduation for 4,424 students. Macro-F1 of 0.70 on unseen students, against 0.22 for the baseline. I handled training, cross-validation and evaluation in a team of four.
 
 title: Delivery Management System
-code: https://github.com/siam1234-Brand/Delivery-Management-System_cSharp-Project
+code: https://github.com/siam1234-Brand/delivery-management-system
 tags: C#, SQL Server
 image: images/delivery.jpg
 summary: Desktop application for shipments, payments and tracking, with a workspace for each role. Group project.
 
 title: Computer Network Configuration
-code: https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot
+code: https://github.com/siam1234-Brand/computer-network-configuration
 tags: Cisco Packet Tracer
 image: images/network.jpg
 summary: Working simulations of DHCP, DNS, web and email servers, VLAN routing and IoT devices. Team of two.
 
 title: Hospital Appointment and Management System
-code: https://github.com/siam1234-Brand/hospital_appointment_project
+code: https://github.com/siam1234-Brand/hospital-management-system
 tags: PHP, MySQL
 summary: Admin module for doctors, staff, patients, appointments and billing. Group project.
 
 title: Journey of a Student Life
-code: https://github.com/siam1234-Brand/GRAPHICS-PROJECT.
+code: https://github.com/siam1234-Brand/student-life-opengl
 tags: C++, OpenGL
 image: images/journey.jpg
 summary: Three animated scenes from school to university, drawn entirely in code. Group project.
@@ -128,12 +128,12 @@ tags: Python, Tkinter, NumPy
 summary: Offline desktop application for income, expenses and monthly budgets, with charts and reports. Team of four.
 
 title: Freight Forwarder Management System
-code: https://github.com/siam1234-Brand/DATA-BASE_PROJECT
+code: https://github.com/siam1234-Brand/freight-forwarder-database
 tags: Oracle 10g, SQL
 summary: Database for a logistics company, from ER diagram to third normal form and tested queries. Team of four.
 
 title: Delivery System: requirements, design and testing
-code: https://github.com/siam1234-Brand/software-project
+code: https://github.com/siam1234-Brand/delivery-system-software-engineering
 tags: SRS, UML, Figma
 summary: Requirements specification, use case, class and activity diagrams, and test cases. Group project.
 
