@@ -211,6 +211,18 @@ date: Nov 2026
 image: images/fastrobox-2026-project.jpg
 summary: Certificate of participation.
 
+title: Robo Soccer, Robotics Fest 2025
+place: Ismail Al-Jazari Robotics Fest
+date: Nov 2025
+image: images/robotics-fest-2025.jpg
+summary: Certificate of participation.
+
+title: Circuit Solving, Electronics Fest 2025
+place: Inter-University Electronics Fest, East West University Electronics Club
+date: 2025
+image: images/electronics-fest-2025.jpg
+summary: Certificate of participation.
+
 title: Digital Financial Mastery
 place: Online course, 10 Minute School and bKash
 date: Oct 2025
@@ -230,8 +242,8 @@ date: Since Mar 2018
 title: Member, Bangladesh YoungStar Social Organization
 date: Since May 2019
 
-title: Participant, EEE Electronic Fest and Robotics Fest
-place: AIUB
+title: Participant, Electronics Fest and Robotics Fest
+place: Circuit Solving at East West University, and Robo Soccer
 date: 2025
 
 title: Participant, Math and Science Olympiad
